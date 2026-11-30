@@ -321,3 +321,5 @@ html.js .rv.d1{transition-delay:.12s}html.js .rv.d2{transition-delay:.24s}html.j
 .bk .bkbtn{margin-top:auto;align-self:flex-start}
 @media (max-width:1020px){.bkbar{grid-template-columns:1fr 1fr}.bkmsg{grid-column:1/-1;padding:0}.bkbar-wrap{position:static}.bkgrp{scroll-margin-top:70px}}
 @media (max-width:600px){.bkbar{gap:10px}.bk h3{font-size:1.6rem}}
+
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
